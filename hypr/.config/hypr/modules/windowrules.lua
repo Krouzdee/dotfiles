@@ -30,6 +30,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    match = { class = "Spotify" },
+    workspace = "special:music"
+})
+
+
+hl.window_rule({
     match = { class = "org.telegram.desktop" },
     workspace = "special:messenger"
 })
@@ -93,6 +99,14 @@ hl.window_rule({
     match = { class = "^(mpv|vlc)$" },
     float = true,
     size = "900 600",
+    center = true
+})
+
+-- r2modman
+hl.window_rule({
+    match = { class = "r2modman" },
+    float = true,
+    size = "1300 780",
     center = true
 })
 

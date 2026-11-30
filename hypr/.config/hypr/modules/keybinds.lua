@@ -17,7 +17,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager, { float = true, size = {
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(editor))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("happ"))
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("flclashx"))
 hl.bind(mainMod .. " + H", hl.dsp.exec_cmd("Telegram"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("steam"))
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("equibop"))

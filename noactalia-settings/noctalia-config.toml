@@ -8,11 +8,11 @@ center = [ "workspaces" ]
 end = [ "tray", "keyboard_layout", "notifications", "lock_keys", "clipboard", "network", "volume", "session" ]
 font_family = "JetBrainsMonoNL Nerd Font"
 font_weight = 600
-margin_edge = 6
-margin_ends = 298
+margin_edge = 0
+margin_ends = 219
 padding = 8
 panel_overlap = 0
-position = "bottom"
+position = "top"
 radius = 11
 scale = 1.1000000089406967
 shadow = false
@@ -21,20 +21,49 @@ thickness = 36
 widget_spacing = 5
 
 [desktop_widgets]
-enabled = false
+enabled = true
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-0000000000000003" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 144.0
+    box_width = 384.0
+    cx = 248.0
+    cy = 933.0
+    output = "DVI-D-1"
+    placement_height = 1050.0
+    placement_width = 1680.0
+    rotation = 0.0
+    type = "clock"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 227.64999389648438
+    cy = 755.0
+    output = "DVI-D-1"
+    placement_height = 1050.0
+    placement_width = 1680.0
+    rotation = 0.0
+    type = "media_player"
 
 [dock]
 active_scale = 0.80000001192092896
 background_opacity = 0.99999997764825821
 cross_axis_padding = 7
-enabled = true
+enabled = false
 icon_size = 31
 launcher_position = "end"
 magnification_scale = 1.1000000014901161
 main_axis_padding = 23
-margin_edge = 5
+margin_edge = 0
 pinned = [ "org.telegram.desktop", "equibop", "steam", "osu-lazer", "codium" ]
-position = "left"
+position = "bottom"
 radius = 9
 shadow = false
 show_instance_count = false
@@ -46,14 +75,9 @@ blurred_desktop = true
 fingerprint = false
 
 [lockscreen_widgets]
-enabled = true
+enabled = false
 schema_version = 2
-widget_order = [
-    "lockscreen-login-box@DVI-D-1",
-    "lockscreen-login-box@HDMI-A-1",
-    "lockscreen-widget-0000000000000002",
-    "lockscreen-widget-0000000000000003"
-]
+widget_order = [ "lockscreen-login-box@DVI-D-1", "lockscreen-login-box@HDMI-A-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -72,7 +96,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DVI-D-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -93,13 +117,13 @@ widget_order = [
     cx = 960.0
     cy = 898.0
     output = "HDMI-A-1"
-    placement_height = 0.0
-    placement_width = 0.0
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -141,8 +165,8 @@ background_opacity = 0.95999997854232788
 
 [osd]
 orientation = "vertical"
-position = "bottom_right"
-position_vertical = "top_right"
+position = "top_right"
+position_vertical = "center_right"
 
     [osd.kinds]
     keyboard_backlight = false
@@ -151,12 +175,15 @@ position_vertical = "top_right"
     media = false
     privacy = false
 
+[plugin_settings."noctalia/mpvpaper"]
+video_directory = "/home/krouzdee/Pictures/Wallpapers/Video"
+
 [plugins]
 auto_update = "none"
 enabled = [ "aristides/udiskie" ]
 
 [shell]
-app_icon_color = "outline"
+app_icon_color = "outline_variant"
 font_family = "JetBrainsMonoNL Nerd Font Mono"
 lang = "ru"
 password_style = "random"
@@ -165,6 +192,7 @@ polkit_agent = true
     [shell.launcher]
     categories = false
     show_icons = false
+    width = 680
 
     [shell.panel]
     control_center_placement = "floating"
@@ -179,25 +207,27 @@ polkit_agent = true
 
 [theme]
 builtin = "Kanagawa"
-community_palette = "Kanagawa Paper"
+community_palette = "Jiva Paper"
+custom_palette = "wallpaperbetter-com-1680x1050-fs"
+mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "soft"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "foot", "gtk3", "gtk4", "hyprland", "qt" ]
-    community_ids = [ "fastfetch", "papirus-icons" ]
+    community_ids = [ "fastfetch", "papirus-icons", "thunar" ]
 
 [wallpaper.default]
-path = "/home/krouzdee/Pictures/Wallpapers/sewerslvt.jpg"
+path = "/home/krouzdee/Pictures/Wallpapers/wallpaperbetter.com_1680x1050.jpg"
 
 [wallpaper.last]
-path = "/home/krouzdee/Pictures/Wallpapers/sewerslvt.jpg"
+path = "/home/krouzdee/Pictures/Wallpapers/wallpaperbetter.com_1680x1050.jpg"
 
 [wallpaper.monitors.DVI-D-1]
-path = "/home/krouzdee/Pictures/Wallpapers/sewerslvt.jpg"
+path = "/home/krouzdee/Pictures/Wallpapers/wallpaperbetter.com_1680x1050.jpg"
 
 [wallpaper.monitors.HDMI-A-1]
-path = "/home/krouzdee/Pictures/Wallpapers/wallpaper_3.png"
+path = "/home/krouzdee/Pictures/Wallpapers/sewerslvt.jpg"
 
 [weather]
 enabled = false
@@ -238,7 +268,7 @@ detached_panel = true
 drawer = true
 drawer_item_size = 17.0
 match_adjacent_spacing = true
-pinned = [ "steam" ]
+pinned = [ "Яндекс Музыка", "steam", "equibop", "spotify-client" ]
 scale = 1.05
 
 [widget.workspaces]
