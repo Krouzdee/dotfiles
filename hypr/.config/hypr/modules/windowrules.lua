@@ -34,6 +34,11 @@ hl.window_rule({
     workspace = "special:music"
 })
 
+hl.window_rule({
+    match = { class = "yamusic-rs" },
+    workspace = "special:music"
+})
+
 
 hl.window_rule({
     match = { class = "org.telegram.desktop" },
